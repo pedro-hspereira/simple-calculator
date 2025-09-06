@@ -1,3 +1,4 @@
-# Calculadora simples
+# Simple calculator
 
-### Projeto para fins acadêmicos sobre HTML, CSS e JavaScript
+### Academic project in order to use HTML, CSS and JavaScript
+Handles addition, subtraction, multiplication and division
